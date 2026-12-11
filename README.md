@@ -40,6 +40,7 @@ For the attacker models, the theoretical background and the results, see the pap
 | [`pluribus_helpers/ddm_recursion.py`](pluribus_helpers/ddm_recursion.py) | The one-round DDM by layered recursion (used for the runtime comparison) |
 | [`pluribus_helpers/regions.py`](pluribus_helpers/regions.py) | Output threshold, linkable region and privacy region of a DDM |
 | [`experiments/`](experiments) | One script per experiment, plus [`run_all.py`](experiments/run_all.py) |
+| [`ddms/`](ddms) | Precomputed DDMs: one S-box (widths 1–10), one layer on the 1,080-bit MinHash input, and the MinHash initialization |
 | [`notebooks/paper_figures.ipynb`](notebooks/paper_figures.ipynb) | Draws the paper's figures from the experiment results |
 | [`datasets/`](datasets) | The FakeName datasets (compressed) and the attack dataset |
 | `graphMatching/`, `nepal/`, `BreakingBAD/` | The attacks and the SAUL encoder, as Git submodules |
@@ -89,6 +90,9 @@ kernel = balanced_ps_kernel(1080, 3, cache_dir="outputs/ddm_cache")["kernel"]  #
 ddm = minhash_jaccard_similarity_pmf(jaccard_similarity_grid()) @ np.linalg.matrix_power(kernel, 8)
 # ddm[i, h]: probability of output HD 2h for plaintexts at Jaccard similarity 1 - i/1000
 ```
+
+
+Precomputed DDMs for all S-box widths up to 10 are in [`ddms/`](ddms), with a description of their layout.
 
 
 ## Datasets
