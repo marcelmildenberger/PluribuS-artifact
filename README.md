@@ -189,6 +189,5 @@ If you use this repository, please cite the paper:
 
 ## License
 
-(TBD)
-
-The FakeName datasets and the attack implementations in the submodules are licensed under the GPLv3.
+This code is licensed under [GPLv3](LICENSE.txt).
+The FakeName datasets and the attack implementations in the submodules are licensed under the GPLv3 as well.
