@@ -1,0 +1,36 @@
+# Python 3.11.
+numpy==1.26.4
+pandas==2.0.3
+scipy==1.11.4
+matplotlib~=3.10.0
+threadpoolctl==3.6.0
+numba==0.63.1
+llvmlite==0.46.0
+
+# Attacks: SAUL encoder and H-GMA (BreakingBAD), GMA (graphMatching), NEPAL.
+# Install a PyTorch build that matches your CUDA driver if pip's default does not.
+torch>=2.2,<3
+bitarray==2.7.6
+clkhash==0.18.3
+scikit-learn==1.2.2
+aesara==2.9.4
+setuptools==73.0.1
+gensim==4.3.3
+hickle==5.0.3
+joblib==1.2.0
+networkx==3.6.1
+pecanpy==2.0.9
+POT==0.9.6.post1
+tqdm==4.65.2
+mkl==2024.0.0; sys_platform == "linux" and platform_machine == "x86_64"
+sparse-dot-mkl==0.9.10; sys_platform == "linux" and platform_machine == "x86_64"
+ml-dtypes==0.5.4
+pyarrow==22.0.0
+ipywidgets==8.1.0
+optuna==3.6.2
+ray[tune]==2.53.0
+seaborn==0.13.2
+tensorboard==2.13.0
+
+# Figures.
+jupyter
