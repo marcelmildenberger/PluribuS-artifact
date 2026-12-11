@@ -77,7 +77,7 @@ encoder = PluribuSEncoder(key="shared secret", config=PluribuSConfig(sbox_width=
 codes = encoder.encode_dataset(["johnsmith1985", "jonsmith1985", "marydoe1970"])  # (3, 1080) booleans
 
 hd = lambda i, j: np.count_nonzero(codes[i] != codes[j])
-print(hd(0, 1), hd(0, 2))  # 490 514
+print(hd(0, 1), hd(0, 2))  # 478 544
 ```
 
 Records are matched by the Hamming distance of their encodings. For $b=3$, the output threshold that the DDM gives is HD $\le 510$ at $r=8$ and HD $\le 560$ at $r=12$.
