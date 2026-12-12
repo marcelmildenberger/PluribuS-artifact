@@ -1,11 +1,11 @@
 [submodule "graphMatching"]
 	path = graphMatching
 	url = https://github.com/marcelmildenberger/graphMatching.git
-	branch = pluribus
+	branch = additional-encodings
 [submodule "nepal"]
 	path = nepal
 	url = https://github.com/marcelmildenberger/neural-pattern-learning-attack.git
-	branch = pluribus
+	branch = additional-encodings
 [submodule "BreakingBAD"]
 	path = BreakingBAD
 	url = https://github.com/SchaeferJ/BreakingBAD.git
